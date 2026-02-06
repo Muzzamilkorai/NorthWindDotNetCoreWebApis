@@ -1,0 +1,6 @@
+@dotnetCoreNorthwindApis_HostAddress = http://localhost:5022
+
+GET {{dotnetCoreNorthwindApis_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
